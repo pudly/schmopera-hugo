@@ -78,7 +78,7 @@ In a smaller but attention-getting role the incomparable mezzo-soprano Stephanie
 Soprano Janai Brugger sang with dramatic conviction the role of Francis Hodge, an embittered slave woman and Joshua Blue, a tenor of heroic capabilities sang Thomas Havens. Together these two not only guide Lincoln in the bardo but point him towards the Emancipation Proclamation.
 
 <figure data-type="image">{{% md %}}![](https://res.cloudinary.com/schmopera/image/upload/v1796067287/Christine_Goerke_as_the_Reverend_Everett_Sobers_as_Willie_Lincoln_Jonah_Hoskins_as_Bevins_and_Ryan_McKinny_as_Vollman_in_Missy_Mazzoli_s__Lincoln_in_the_Bardo.__Photo__Karen_Almond___Met_Opera_ai1b6u.jpg){{% /md %}}
-<figcaption>Christine Goerke as the Reverend, Everett Sobers, Jonah Hoskins as Bevins and Ryan McKinny as Vollman in Missy Mazzoli's Lincoln in the Bardo. Credit: Karen Almond / Met Opera.</figcaption>
+<figcaption>Christine Goerke as the Reverend, Everett Sober, Jonah Hoskins as Bevins and Ryan McKinny as Vollman in Missy Mazzoli's Lincoln in the Bardo. Credit: Karen Almond / Met Opera.</figcaption>
 </figure>
 
 The human cost of war and the emotional destruction from losing a child are heart-wrenching elements that remind us of the universality and timelessness of Lincoln's plight. With its politics firmly planted in Vavrek's libretto, room is left for the silly, selfish and in the case of the Reverend, delusional virtuousness. Adorned with Mazzoli's music that weaves and juxtaposes one musical form after another in previously unimaginable ways, we find ourselves in the best of hands to guide us on our journey through the bardo.
