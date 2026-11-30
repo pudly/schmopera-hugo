@@ -10,14 +10,14 @@ This interesting industry of ours has traditionally lacked a voice in a digital 
 
 ## Who can contribute?
 
-- ### Atrists
-The stars. We all love you and your audience is continously striving to live vicariously through you. Regale us with your horror stories, your greatest successes, your embarassing moments. On stage and off stage, we are all (almost perversely) interested in everything that you do!</li>
+- ### Artists
+The stars. We all love you and your audience is continuously striving to live vicariously through you. Regale us with your horror stories, your greatest successes, your embarrassing moments. On stage and off stage, we are all (almost perversely) interested in everything that you do!</li>
 
 - ### Students
-Your opinion is probably one of the more important ones for our industry. We'd love to know why you're doing this, how you're doing it, and what questions you have for the industry as you're leading up to doing this for a living. What are some of the tips and tricks you've picked up while navigating the learning curves and challenges presented in this process?
+Your opinion is probably one of the most important ones for our industry. We'd love to know why you're doing this, how you're doing it, and what questions you have for the industry as you're leading up to doing this for a living. What are some of the tips and tricks you've picked up while navigating the learning curves and challenges presented in this process?
 
 - ### Parents of students
-You are the silent heros of the arts. the relentless crusaders who provide the initial push to the up and comers and the students of the arts. How has your experience been to date? What is it like catering to an aspiring artist? How do you keep your kids motivated, and constantly driving forward?
+You are the silent heroes of the arts. the relentless crusaders who provide the initial push to the up and comers and the students of the arts. How has your experience been to date? What is it like catering to an aspiring artist? How do you keep your kids motivated, and constantly driving forward?
 
 - ### Teachers and Coaches
 Tips, tricks, lessons, life advice, etc., are all welcome! What makes a student shine? What is this industry going to provide the young ones who are interested in it in the long run? How do you get started if you have an interest in this art?
@@ -38,7 +38,7 @@ While we're open to anything and everything to do with opera, here are a few exa
 - Experiences and introspectives
 - What works in this industry
 - What doesn't work in this industry
-- Humorous obeservations and happenings
+- Humourous observations and happenings
 
 ## How to contribute
 
